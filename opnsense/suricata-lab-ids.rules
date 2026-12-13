@@ -1,0 +1,18 @@
+# Suricata - Regle de threat intelligence (ecrite pour le lab)
+#
+# Interfaces surveillees : WAN (em0) + OPT1/USR (em2), mode IDS (PCAP).
+# Jeux de regles ET Open actives : emerging-attack_response + feeds abuse.ch
+# (Feodo Tracker, ThreatFox, URLhaus).
+#
+# Regle custom : alerte sur tout trafic vers une IP marquee "malveillante"
+# (simulation d'un flux de C2 / exfiltration vers un indicateur connu).
+# sid >= 1000000 = plage reservee aux regles locales.
+
+alert ip any any -> 1.2.3.4 any ( \
+    msg:"LAB-IDS: trafic vers IP signalee (threat intel)"; \
+    classtype:trojan-activity; \
+    sid:1000001; rev:1; )
+
+# Declenchement du test :  ping 1.2.3.4  depuis un hote surveille.
+# Le paquet sort par le WAN, Suricata le voit et leve l'alerte (onglet Alerts),
+# qui part ensuite vers Wazuh via syslog.

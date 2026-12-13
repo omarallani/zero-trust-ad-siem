@@ -1,0 +1,17 @@
+<!--
+  Wazuh - Reception des journaux syslog d'OPNsense
+  A ajouter dans /var/ossec/etc/ossec.conf sur le manager, puis
+  `systemctl restart wazuh-manager`.
+
+  N'accepte que l'adresse du pare-feu (allowed-ips) : le port 514 n'est
+  pas ouvert a tout le reseau.
+-->
+<ossec_config>
+  <remote>
+    <connection>syslog</connection>
+    <port>514</port>
+    <protocol>udp</protocol>
+    <allowed-ips>10.10.30.254</allowed-ips>
+    <local_ip>10.10.30.20</local_ip>
+  </remote>
+</ossec_config>

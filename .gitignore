@@ -1,0 +1,10 @@
+# Secrets et notes locales
+*credentials*
+*.secret
+*SHA256SUMS*
+.env
+
+# Artefacts systeme
+Thumbs.db
+desktop.ini
+.DS_Store
