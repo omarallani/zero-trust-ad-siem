@@ -96,6 +96,12 @@ L'état après durcissement : **Domain Admins** réduit à `Administrator` + `ad
 
 ![Tiering AD, Domain Admins et verrouillage](docs/screenshots/ad-tiering-domain-admins.png)
 
+### Collecte (Wazuh)
+
+Les agents remontent au SIEM depuis chaque segment — ici le poste d'administration (ADMIN-PAW, segment ADM) et le contrôleur de domaine (DOMAIN-CTRL, segment SRV), tous deux actifs, à côté du syslog du pare-feu :
+
+![Agents Wazuh connectés](docs/screenshots/wazuh-agents-connectes.png)
+
 ### Détection (Wazuh / Suricata)
 
 Le tableau de bord Threat Hunting de Wazuh — ventilation MITRE ATT&CK et répartition par agent :
