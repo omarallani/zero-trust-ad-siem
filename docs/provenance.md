@@ -25,7 +25,7 @@ est verifiee avant usage (fichiers `SHA256SUMS` conserves hors depot).
 - **Scripts analyses** : shellcheck + PSScriptAnalyzer en CI.
 - **Commits signes** recommandes (`git commit -S`).
 
-## Limite assumee 
+## Limite assumee (a discuter a l'oral)
 
 L'installation de Wazuh via `curl | bash` est pratique mais contestable du point
 de vue supply chain. En production : verification de la signature GPG des paquets,

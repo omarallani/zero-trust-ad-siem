@@ -29,3 +29,7 @@ maintenables. Ils sont references par les regles de filtrage (`firewall-rules.md
 | `P_WAZUH` | 1514, 1515 | Agent Wazuh (events + enrolment) |
 | `P_WEB`   | 80, 443 | HTTP / HTTPS |
 | `RFC1918` | 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16 | Reseaux prives (pour distinguer interne / Internet) |
+
+## Capture
+
+![Alias OPNsense](../docs/screenshots/opnsense-aliases.png)

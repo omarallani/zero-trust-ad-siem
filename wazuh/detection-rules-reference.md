@@ -42,3 +42,25 @@ la remontee propre dans Wazuh se ferait via :
 - integration `eve.json` par un agent sur un collecteur, ou
 - un decodeur/regle Wazuh sur-mesure pour le format syslog Suricata, ou
 - une regle derivee de Sigma.
+
+## Captures
+
+Les agents connectés (collecte multi-segments : poste d'admin + contrôleur de domaine) :
+
+![Agents Wazuh connectés](../docs/screenshots/wazuh-agents-connectes.png)
+
+Le tableau de bord avec la ventilation MITRE ATT&CK :
+
+![Tableau de bord MITRE](../docs/screenshots/wazuh-dashboard-mitre.png)
+
+Les attaques retrouvées dans le SIEM (T4 échecs + verrouillage, T6 blocages pare-feu) :
+
+![Attaques détectées](../docs/screenshots/wazuh-attaques-detectees.png)
+
+L'ajout d'un compte à Domain Admins (T5), règle 60159 niveau 12 :
+
+![T5 Domain Admins](../docs/screenshots/wazuh-t5-domain-admins.png)
+
+L'alerte Suricata sur la règle de threat-intel personnalisée :
+
+![Alertes Suricata](../docs/screenshots/suricata-alertes.png)

@@ -39,3 +39,15 @@ Regles par defaut conservees ; le DC initie DNS/NTP sortant vers le WAN.
 Le test **T6** valide la ligne DMZ #2 : depuis le serveur web expose, toute
 tentative vers l'interne (SMB, LDAP, Kerberos, RDP, WinRM, ping) est bloquee
 et correlee par Wazuh (regle 87702, niveau 10).
+
+## Captures
+
+La vue unifiée des règles (toutes interfaces), politique default-deny :
+
+![Règles du pare-feu OPNsense](../docs/screenshots/opnsense-firewall-rules.png)
+
+### IDS Suricata
+
+Suricata tourne dans OPNsense en mode IDS (PCAP) sur les interfaces USR (OPT1) et WAN ; ses alertes partent vers syslog :
+
+![Configuration Suricata](../docs/screenshots/opnsense-suricata-settings.png)

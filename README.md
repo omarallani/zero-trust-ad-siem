@@ -38,7 +38,7 @@ zero-trust-ad-siem/
 ├── wazuh/                Bloc syslog ossec.conf + référence des règles de détection
 ├── tests/                Scripts des tests d'attaque T4 (spray) et T6 (rebond DMZ)
 ├── docs/                 Architecture, plan de tests et preuves, captures
-├── SECURITY.md           Provenance et intégrité (angle supply chain)
+├── docs/provenance.md    Provenance et intégrité (angle supply chain)
 └── .github/workflows/    CI de sécurité : gitleaks, shellcheck, PSScriptAnalyzer
 ```
 
@@ -122,7 +122,7 @@ Et l'IDS Suricata, qui lève une alerte sur le trafic vers l'IP marquée grâce 
 
 ## Provenance et supply chain
 
-Versions figées, empreintes SHA256 vérifiées, secrets hors dépôt, scripts analysés en CI. Détail dans [`SECURITY.md`](SECURITY.md).
+Versions figées, empreintes SHA256 vérifiées, secrets hors dépôt, scripts analysés en CI. Détail dans [`docs/provenance.md`](docs/provenance.md).
 
 ## Limites et suites
 
